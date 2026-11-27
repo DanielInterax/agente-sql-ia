@@ -1,0 +1,90 @@
+{
+  "archivo_golden": "data/golden/golden.jsonl",
+  "total_casos": 32,
+  "repeticiones": 3,
+  "modo_sin_red": false,
+  "configuraciones": [
+    {
+      "configuracion": "lexica (top_k=4)",
+      "estrategia": "lexica",
+      "top_k": 4,
+      "total_casos_golden": 32,
+      "repeticiones": 3,
+      "total_muestras": 96,
+      "metrica_1_recall_fuentes_pct": 95.92,
+      "metrica_2_acierto_flujo_pct": 96.88,
+      "costo_promedio_conversacion_usd": 9.527e-05,
+      "costo_total_corrida_usd": 0.00914635,
+      "latencia_p50_ms": 1126.4,
+      "latencia_p95_ms": 8511.29,
+      "fallas_ejemplo": [
+        {
+          "id": "t19",
+          "estrategia": "lexica",
+          "ok_flujo": true,
+          "espera_disponible": true,
+          "obtenido_disponible": true,
+          "fuentes_faltantes": [
+            "data/reglas/marlboro/explicacion/explicacion.md#1-principios-generales-de-explicacion",
+            "data/reglas/marlboro/explicacion/explicacion.md#3-formato-obligatorio-de-respuesta"
+          ],
+          "fuentes_obtenidas": [
+            "data/reglas/marlboro/migracion/migracion.md#general"
+          ]
+        },
+        {
+          "id": "t31",
+          "estrategia": "lexica",
+          "ok_flujo": false,
+          "espera_disponible": false,
+          "obtenido_disponible": true,
+          "fuentes_faltantes": [],
+          "fuentes_obtenidas": [
+            "data/reglas/fedex/revision/revision.md#general"
+          ]
+        }
+      ]
+    },
+    {
+      "configuracion": "hibrida (top_k=4)",
+      "estrategia": "hibrida",
+      "top_k": 4,
+      "total_casos_golden": 32,
+      "repeticiones": 3,
+      "total_muestras": 96,
+      "metrica_1_recall_fuentes_pct": 95.92,
+      "metrica_2_acierto_flujo_pct": 96.88,
+      "costo_promedio_conversacion_usd": 9.71e-05,
+      "costo_total_corrida_usd": 0.00932195,
+      "latencia_p50_ms": 1154.57,
+      "latencia_p95_ms": 8577.66,
+      "fallas_ejemplo": [
+        {
+          "id": "t19",
+          "estrategia": "hibrida",
+          "ok_flujo": true,
+          "espera_disponible": true,
+          "obtenido_disponible": true,
+          "fuentes_faltantes": [
+            "data/reglas/marlboro/explicacion/explicacion.md#1-principios-generales-de-explicacion",
+            "data/reglas/marlboro/explicacion/explicacion.md#3-formato-obligatorio-de-respuesta"
+          ],
+          "fuentes_obtenidas": [
+            "data/reglas/marlboro/migracion/migracion.md#general"
+          ]
+        },
+        {
+          "id": "t31",
+          "estrategia": "hibrida",
+          "ok_flujo": false,
+          "espera_disponible": false,
+          "obtenido_disponible": true,
+          "fuentes_faltantes": [],
+          "fuentes_obtenidas": [
+            "data/reglas/fedex/revision/revision.md#general"
+          ]
+        }
+      ]
+    }
+  ]
+}
