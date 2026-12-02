@@ -1,5 +1,4 @@
 ================================================================================
-DOCUMENTO DE REFERENCIA PARA README.md (PUNTOS 1 AL 7)
 Proyecto: Agente Analizador, Revisor y Migrador de Scripts SQL por Cliente
 Repositorio: https://github.com/DanielInterax/agente-sql-ia
 URL pública (Render): https://agente-sql-ia.onrender.com
