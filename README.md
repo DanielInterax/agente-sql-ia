@@ -1,4 +1,3 @@
-================================================================================
 Proyecto: Agente Analizador, Revisor y Migrador de Scripts SQL por Cliente
 Repositorio: https://github.com/DanielInterax/agente-sql-ia
 URL pública (Render): https://agente-sql-ia.onrender.com
